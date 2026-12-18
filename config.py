@@ -11,13 +11,13 @@ ENABLED_PAGES = "1,2,3"
 PAGE_SOURCES = {
     1: {"source": "github", "title": "GitHub 热门"},
     #1: {"source": "bilibili", "title": "B站热搜"},
-    3: {"source": "zhihu", "title": "知乎热榜"}
-    # RSS/Atom 示例：
-    # 3: {
-    #     "source": "rss",
-    #     "title": "少数派",
-    #     "url": "https://sspai.com/feed",
-    # },
+    3: {
+        "source": "rss",
+        "title": "Solidot",
+        "url": "https://www.solidot.org/index.rss",
+    },
+    # 内置源示例：{"source": "zhihu", "title": "知乎热榜"}
+    # RSS/Atom 示例：少数派 https://sspai.com/feed
 }
 # NBA 赛事数据源："espn"（默认，免 key）或 "official"（NBA 官方 CDN）。
 NBA_SCORE_SOURCE = "espn"
